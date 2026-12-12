@@ -223,3 +223,6 @@ footer span:first-child {
   
   .photo.tall, .photo.wide { grid-row: span 1; grid-column: span 1; }
 }
+
+.form-status { font-size: 0.85rem; color: var(--primary); min-height: 1.2em; }
+.send-btn:disabled { opacity: 0.6; cursor: wait; }
